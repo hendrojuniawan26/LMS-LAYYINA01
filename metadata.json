@@ -1,0 +1,6 @@
+{
+  "name": "Pesantren Virtual Nur Muhammad Banjaran",
+  "description": "Portal pendidikan agama Islam terpadu Pesantren Virtual Nur Muhammad Banjaran untuk Santri, Ustadz, dan Admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
